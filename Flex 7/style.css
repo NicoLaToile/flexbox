@@ -4,18 +4,10 @@ html, body{
 }
 
 body{
-   display: flex;
-   flex-wrap: wrap;
-   justify-content: center;
-   align-items: center;
-   gap: 10px;
-   margin: 0;
+   
 }
 
 span{
-   display: flex;
-   width: 49%;
-   height: 49%;
    background: mediumslateblue;
 }
 
@@ -24,36 +16,4 @@ span{
    height: 150px;
    background: white;
    border-radius: 100%;
-}
-
-.noir{
-   background: black;
-}
-
-.gris{
-   background: grey;
-}
-
-.isole{
-   align-self: flex-end;
-}
-
-#rectangle-1{
-   display: flex;
-   justify-content: center;
-   align-items: center;
-}
-
-#rectangle-2{
-   align-items: center;
-   justify-content: flex-start;
-}
-
-#rectangle-3{
-   align-items: flex-end;
-   justify-content: flex-end;
-}
-
-#rectangle-4{
-   justify-content: space-between;
 }
